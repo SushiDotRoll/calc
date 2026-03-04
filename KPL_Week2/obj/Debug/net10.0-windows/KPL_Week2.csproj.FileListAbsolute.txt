@@ -1,0 +1,16 @@
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\bin\Debug\net10.0-windows\KPL_Week2.exe
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\bin\Debug\net10.0-windows\KPL_Week2.deps.json
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\bin\Debug\net10.0-windows\KPL_Week2.runtimeconfig.json
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\bin\Debug\net10.0-windows\KPL_Week2.dll
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\bin\Debug\net10.0-windows\KPL_Week2.pdb
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.Form1.resources
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.csproj.GenerateResource.cache
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.AssemblyInfo.cs
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.dll
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\refint\KPL_Week2.dll
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.pdb
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\KPL_Week2.genruntimeconfig.cache
+C:\Users\Lenovo\Documents\Matkul_KPL\KPL_Week2\KPL_Week2\obj\Debug\net10.0-windows\ref\KPL_Week2.dll
